@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7f5af0&height=200&section=header&text=Yo,%20I'm%20Tanapol&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineering%20Student%20%7C%20Game%20Development&descSize=18&descAlignY=58" width="100%" alt="Yo, I'm Tanapol" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=A78BFA&center=true&vCenter=true&width=520&lines=Respawn.;Debug.;Level+up.;Building+worlds+you+can+step+into." alt="Respawn. Debug. Level up." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=true&repeat=false&width=520&height=80&lines=Respawn.+Debug.+Level+up.;Building+worlds+you+can+step+into." alt="Respawn. Debug. Level up." />
 
 ![Level](https://img.shields.io/badge/Level-Year_3-7f5af0?style=flat-square)
 ![Guild](https://img.shields.io/badge/Guild-RMUTL_Chiang_Mai-7f5af0?style=flat-square)
