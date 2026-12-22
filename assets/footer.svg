@@ -1,1 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" aria-hidden="true"><defs><linearGradient id="g"><stop offset="0" stop-color="#1f0f0d"/><stop offset=".5" stop-color="#ff8a3d"/><stop offset="1" stop-color="#1f0f0d"/></linearGradient></defs><path d="M0 45 C 200 5, 400 85, 600 45 S 1000 5, 1200 45 V90 H0Z" fill="url(#g)" opacity=".45"/><path d="M0 62 C 200 30, 400 98, 600 62 S 1000 30, 1200 62 V90 H0Z" fill="url(#g)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 80" aria-hidden="true"><defs><linearGradient id="g"><stop offset="0" stop-color="#5a1b3a"/><stop offset=".5" stop-color="#e8739f"/><stop offset="1" stop-color="#5a1b3a"/></linearGradient>
+<g id="f"><path id="q" d="M0 0C-7 -4 -6.500 -12 -2 -14L0 -11.500L2 -14C6.500 -12 7 -4 0 0Z"/><use href="#q" transform="rotate(72)"/><use href="#q" transform="rotate(144)"/><use href="#q" transform="rotate(216)"/><use href="#q" transform="rotate(288)"/><circle r="2.400" fill="#c2386f"/><path d="M0 0V-6M0 0L5.700 -1.900M0 0L3.500 4.900M0 0L-3.500 4.900M0 0L-5.700 -1.900" stroke="#d65a8c" stroke-width=".8"/></g>
+</defs><path d="M0 52 C 200 30, 400 74, 600 52 S 1000 30, 1200 52 V80 H0Z" fill="url(#g)"/>
+<use href="#f" transform="translate(908 62)rotate(56)scale(0.86)" fill="#ffd9e8"/>
+<use href="#f" transform="translate(336 69)rotate(91)scale(0.78)" fill="#f7aecb"/>
+<use href="#f" transform="translate(114 45)rotate(247)scale(0.69)" fill="#ffd9e8"/>
+<use href="#f" transform="translate(245 68)rotate(126)scale(0.97)" fill="#f7aecb"/>
+<use href="#f" transform="translate(844 53)rotate(157)scale(1.01)" fill="#ffd9e8"/>
+<use href="#f" transform="translate(405 58)rotate(137)scale(1.04)" fill="#f39abf"/>
+<use href="#f" transform="translate(238 69)rotate(222)scale(0.78)" fill="#ffd9e8"/>
+<use href="#f" transform="translate(6 75)rotate(306)scale(0.72)" fill="#f39abf"/>
+<use href="#f" transform="translate(352 70)rotate(239)scale(0.70)" fill="#ffd9e8"/>
+<use href="#f" transform="translate(1101 78)rotate(326)scale(0.94)" fill="#f39abf"/>
+<use href="#f" transform="translate(780 59)rotate(300)scale(0.79)" fill="#f39abf"/>
+<use href="#f" transform="translate(1157 78)rotate(356)scale(0.98)" fill="#ffd9e8"/>
+<use href="#f" transform="translate(417 52)rotate(20)scale(1.01)" fill="#ffd9e8"/>
+<use href="#f" transform="translate(941 67)rotate(110)scale(1.02)" fill="#f7aecb"/>
+<use href="#f" transform="translate(1112 71)rotate(356)scale(0.70)" fill="#ffd9e8"/>
+<use href="#f" transform="translate(979 53)rotate(159)scale(1.06)" fill="#ffd9e8"/>
+<use href="#f" transform="translate(480 53)rotate(144)scale(0.95)" fill="#f7aecb"/>
+<use href="#f" transform="translate(807 63)rotate(216)scale(0.71)" fill="#ffd9e8"/>
+<use href="#f" transform="translate(406 63)rotate(321)scale(0.92)" fill="#f39abf"/>
+<use href="#f" transform="translate(149 43)rotate(165)scale(0.60)" fill="#ffd9e8"/>
+<use href="#f" transform="translate(57 65)rotate(91)scale(0.89)" fill="#f7aecb"/>
+<use href="#f" transform="translate(67 53)rotate(249)scale(0.84)" fill="#f7aecb"/>
+<use href="#f" transform="translate(1038 58)rotate(3)scale(1.05)" fill="#f39abf"/>
+<use href="#f" transform="translate(1112 66)rotate(130)scale(0.61)" fill="#f7aecb"/>
+<use href="#f" transform="translate(208 72)rotate(199)scale(0.64)" fill="#ffd9e8"/>
+<use href="#f" transform="translate(124 46)rotate(294)scale(0.72)" fill="#f7aecb"/>
+<use href="#f" transform="translate(31 52)rotate(45)scale(0.62)" fill="#f39abf"/>
+<use href="#f" transform="translate(789 76)rotate(206)scale(0.86)" fill="#ffd9e8"/>
+<use href="#f" transform="translate(510 44)rotate(185)scale(0.68)" fill="#f7aecb"/>
+<use href="#f" transform="translate(98 48)rotate(271)scale(0.89)" fill="#f39abf"/>
+<use href="#f" transform="translate(163 47)rotate(220)scale(1.00)" fill="#ffd9e8"/>
+<use href="#f" transform="translate(1106 87)rotate(24)scale(0.80)" fill="#f7aecb"/>
+<use href="#f" transform="translate(612 64)rotate(163)scale(1.07)" fill="#f39abf"/>
+<use href="#f" transform="translate(142 50)rotate(25)scale(0.90)" fill="#f7aecb"/>
+<use href="#f" transform="translate(375 69)rotate(265)scale(0.84)" fill="#f7aecb"/>
+<use href="#f" transform="translate(470 59)rotate(93)scale(0.91)" fill="#ffd9e8"/>
+<use href="#f" transform="translate(1126 74)rotate(326)scale(0.82)" fill="#f39abf"/>
+<use href="#f" transform="translate(472 44)rotate(351)scale(0.83)" fill="#f39abf"/>
+<use href="#f" transform="translate(1102 86)rotate(236)scale(0.72)" fill="#f39abf"/>
+<use href="#f" transform="translate(919 51)rotate(335)scale(0.88)" fill="#f39abf"/>
+<use href="#f" transform="translate(67 56)rotate(154)scale(0.95)" fill="#f7aecb"/>
+<use href="#f" transform="translate(515 54)rotate(187)scale(0.71)" fill="#ffd9e8"/>
+<use href="#f" transform="translate(1001 65)rotate(243)scale(0.77)" fill="#f39abf"/>
+<use href="#f" transform="translate(489 51)rotate(282)scale(1.00)" fill="#ffd9e8"/>
+<use href="#f" transform="translate(307 83)rotate(91)scale(0.98)" fill="#f7aecb"/>
+<use href="#f" transform="translate(460 52)rotate(160)scale(1.06)" fill="#f7aecb"/>
+</svg>
