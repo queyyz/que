@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Yo, I'm Tanapol" />
+<img src="./assets/sakura-banner.svg" width="100%" alt="Yo, I'm Tanapol" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=24&duration=2500&pause=1000&color=E8739F&center=true&vCenter=true&multiline=true&repeat=false&width=520&height=80&lines=Respawn.+Debug.+Level+up.;Building+worlds+you+can+step+into." alt="Respawn. Debug. Level up." />
 
@@ -160,6 +160,6 @@ Looking for a **Player 2** for an internship or a project? Let's connect.
 
 *Still leveling up, one commit at a time.* 🎮
 
-<img src="./assets/footer.svg" width="100%" alt="" />
+<img src="./assets/sakura-footer.svg" width="100%" alt="" />
 
 </div>
