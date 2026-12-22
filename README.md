@@ -149,16 +149,11 @@ fixes, error handling, dependency updates, and automated API tests.
 
 Looking for a **Player 2** for an internship or a project? Let's connect.
 
-[![GitHub](https://img.shields.io/badge/GitHub-queyyz-181717?style=for-the-badge&logo=github)](https://github.com/queyyz)
-<!-- ถ้าอยากใส่ช่องทางอื่น เช่น LinkedIn:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/[your-id])
--->
-
 ## 📫 ติดต่อ | Contact
 
-- 💼 LinkedIn: [Tanapol Treerattananupap](https://www.linkedin.com/in/kamisato-undefined-5a3042455/)
-- ✉️ [melovekamisatoayaka@gmail.com](mailto:melovekamisatoayaka@gmail.com)
-- 🐙 GitHub: [queyyz](https://github.com/queyyz)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tanapol_Treerattananupap-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIgOGg0LjUwMHYxNEgyek00LjI1MCAxLjcwMGEyLjYwMCAyLjYwMCAwIDEgMSAwIDUuMjAwIDIuNjAwIDIuNjAwIDAgMCAxIDAtNS4yMDB6TTkuMzAwIDhoNC4zMDB2MS45NTBoLjA2Yy42LTEuMTMwIDIuMDYwLTIuMzAwIDQuMjQwLTIuMzAwIDQuNTQwIDAgNS4zODAgMi45ODAgNS4zODAgNi44NjBWMjJoLTQuNDkwdi02LjY0MGMwLTEuNTgwLS4wMy0zLjYyMC0yLjIwMC0zLjYyMC0yLjIxMCAwLTIuNTUwIDEuNzIwLTIuNTUwIDMuNTAwVjIySDkuMzAweiIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/kamisato-undefined-5a3042455/)
+[![Email](https://img.shields.io/badge/Email-melovekamisatoayaka%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:melovekamisatoayaka@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-queyyz-181717?style=for-the-badge&logo=github)](https://github.com/queyyz)
 
 ---
 
