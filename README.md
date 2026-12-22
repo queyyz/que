@@ -156,6 +156,7 @@ Looking for a **Player 2** for an internship or a project? Let's connect.
 
 ## 📫 ติดต่อ | Contact
 
+- 💼 LinkedIn: [Tanapol Treerattananupap](https://www.linkedin.com/in/kamisato-undefined-5a3042455/)
 - ✉️ [melovekamisatoayaka@gmail.com](mailto:melovekamisatoayaka@gmail.com)
 - 🐙 GitHub: [queyyz](https://github.com/queyyz)
 
