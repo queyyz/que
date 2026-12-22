@@ -100,8 +100,6 @@ A Thai-language app for when it's hard to explain where you are over the phone.
 It gets your location, drafts an SMS with a map link, and finds nearby fire
 stations. You send the message yourself; the app doesn't alert emergency services.
 
-<img src="https://raw.githubusercontent.com/queyyz/FireSOSS/HEAD/Docs/images/home.png" width="180" alt="FireSOSS home screen with the SOS button" /> <img src="https://raw.githubusercontent.com/queyyz/FireSOSS/HEAD/Docs/images/sos.png" width="180" alt="Location dialog after confirming an SOS" /> <img src="https://raw.githubusercontent.com/queyyz/FireSOSS/HEAD/Docs/images/stations.png" width="180" alt="Nearby fire stations, shown with sample data" />
-
 **Built with:** Flutter · Dart · Kotlin · OpenStreetMap
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/queyyz/FireSOSS)
