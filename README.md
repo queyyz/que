@@ -154,6 +154,11 @@ Looking for a **Player 2** for an internship or a project? Let's connect.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/[your-id])
 -->
 
+## 📫 ติดต่อ | Contact
+
+- ✉️ [melovekamisatoayaka@gmail.com](mailto:melovekamisatoayaka@gmail.com)
+- 🐙 GitHub: [queyyz](https://github.com/queyyz)
+
 ---
 
 <div align="center">
