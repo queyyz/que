@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7f5af0&height=200&section=header&text=Yo,%20I'm%20Tanapol&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineering%20Student%20%7C%20Game%20Development&descSize=18&descAlignY=58" width="100%" alt="Yo, I'm Tanapol" />
+<img src="./assets/banner.svg" width="100%" alt="Yo, I'm Tanapol" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=true&repeat=false&width=520&height=80&lines=Respawn.+Debug.+Level+up.;Building+worlds+you+can+step+into." alt="Respawn. Debug. Level up." />
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=24&duration=2500&pause=1000&color=F0823A&center=true&vCenter=true&multiline=true&repeat=false&width=520&height=80&lines=Respawn.+Debug.+Level+up.;Building+worlds+you+can+step+into." alt="Respawn. Debug. Level up." />
 
-![Level](https://img.shields.io/badge/Level-Year_3-7f5af0?style=flat-square)
-![Guild](https://img.shields.io/badge/Guild-RMUTL_Chiang_Mai-7f5af0?style=flat-square)
-![Internship](https://img.shields.io/badge/Open_to_internship-Jun_2027_–_Mar_2028-2cb67d?style=flat-square)
-![Visitors](https://komarev.com/ghpvc/?username=queyyz&style=flat-square&color=7f5af0&label=Players+visited)
+![Level](https://img.shields.io/badge/Level-Year_3-b5401f?style=flat-square)
+![Guild](https://img.shields.io/badge/Guild-RMUTL_Chiang_Mai-b5401f?style=flat-square)
+![Internship](https://img.shields.io/badge/Open_to_internship-Jun_2027_–_Mar_2028-b8862b?style=flat-square)
+![Visitors](https://komarev.com/ghpvc/?username=queyyz&style=flat-square&color=b5401f&label=Players+visited)
 
 </div>
 
@@ -62,7 +62,7 @@ so I can understand both how a system works and why people need it.
 ### ⚔️ Active Quest: VR Fire Safety Training System
 
 ![Status](https://img.shields.io/badge/Status-In_Development-f2b705?style=flat-square)
-![Mode](https://img.shields.io/badge/Mode-Solo-7f5af0?style=flat-square)
+![Mode](https://img.shields.io/badge/Mode-Solo-b5401f?style=flat-square)
 ![Platform](https://img.shields.io/badge/Platform-Meta_Quest-0467DF?style=flat-square&logo=meta&logoColor=white)
 ![Course](https://img.shields.io/badge/Course-ENGSE211-555555?style=flat-square)
 
@@ -84,7 +84,7 @@ scene building, scoring system, testing, and documentation.
 **Built with:** Unity · C# · XR Interaction Toolkit · OpenXR · Meta Quest
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/queyyz/Virtual-Reality-Fire-Safety-Training-System)
-[![View Code](https://img.shields.io/badge/View_Code-7f5af0?style=for-the-badge&logo=unity&logoColor=white)](https://github.com/queyyz/VRFireSafetyTraining)
+[![View Code](https://img.shields.io/badge/View_Code-b5401f?style=for-the-badge&logo=unity&logoColor=white)](https://github.com/queyyz/VRFireSafetyTraining)
 
 **In the code so far:** pick from 6 extinguishers, use one in the right order
 (pull, aim, squeeze, sweep), and get a score at the end. The training rules are
@@ -106,7 +106,7 @@ stations. You send the message yourself; the app doesn't alert emergency service
 
 ### 👁️ Side Quest: AI_YOLO
 
-![Type](https://img.shields.io/badge/Type-Object_Detection-7f5af0?style=flat-square)
+![Type](https://img.shields.io/badge/Type-Object_Detection-b5401f?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 An object detector trained to recognise 3 drinks: Miki Strawberry,
@@ -119,7 +119,7 @@ annotations to training, then testing on images, video, and a live camera.
 
 ### 🤝 Co-op Quest: Agent Wallboard
 
-![Mode](https://img.shields.io/badge/Mode-Team-2cb67d?style=flat-square)
+![Mode](https://img.shields.io/badge/Mode-Team-b8862b?style=flat-square)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
 A REST API for tracking call center agents and their status, made with
@@ -160,6 +160,6 @@ Looking for a **Player 2** for an internship or a project? Let's connect.
 
 *Still leveling up, one commit at a time.* 🎮
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f5af0,100:1a1b27&height=120&section=footer" width="100%" alt="" />
+<img src="./assets/footer.svg" width="100%" alt="" />
 
 </div>
