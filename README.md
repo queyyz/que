@@ -66,17 +66,11 @@ so I can understand both how a system works and why people need it.
 ![Platform](https://img.shields.io/badge/Platform-Meta_Quest-0467DF?style=flat-square&logo=meta&logoColor=white)
 ![Course](https://img.shields.io/badge/Course-ENGSE211-555555?style=flat-square)
 
-Practise fighting fires and escaping buildings in VR, safely and
-as many times as you need, without real flames.
-A standalone training prototype built for Meta Quest 2.
-
-**Quest objectives**
-
-- [x] Learn the 4 fire classes and the right extinguisher for each
-- [x] Put out 4 kinds of fire while the system checks your extinguisher and steps
-- [x] Escape from 3 places: a classroom, a dormitory, and an office building
-- [x] Get a score and personal feedback the moment you finish
-- [x] Stay comfortable with free locomotion, speed control, and vignette
+A fire safety training prototype built for Meta Quest 2, so people can practise
+without real flames. You learn the 4 fire classes, put out fires with the right
+extinguisher, and escape from a classroom, a dormitory, and an office building.
+Each level ends with a score and personal feedback. You can also play it on a
+computer without a headset.
 
 **My role:** Everything, solo: requirements, system design, VR development,
 scene building, scoring system, testing, and documentation.
@@ -85,10 +79,6 @@ scene building, scoring system, testing, and documentation.
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/queyyz/VirtualRealityFireSafetyTrainingSystem)
 [![View Code](https://img.shields.io/badge/View_Code-c2477b?style=for-the-badge&logo=unity&logoColor=white)](https://github.com/queyyz/VirtualRealityFireSafetyTrainingSystem/tree/main/unity)
-
-**What's inside:** 1 lesson, 4 firefighting levels, 3 evacuation levels, and
-free practice in 4 places. You can also play it on a computer without a headset.
-The training rules are plain C#, so they can be tested without opening Unity.
 
 ### 🔥 Side Quest: FlameMatch
 
