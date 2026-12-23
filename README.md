@@ -21,7 +21,7 @@
 | 🛡️ **Class** | Game Developer · Software Engineering Student |
 | 🏰 **Guild** | Rajamangala University of Technology Lanna (RMUTL), Chiang Mai 🇹🇭 |
 | 📈 **Level** | Year 3 · Graduating in 2028 |
-| ⚔️ **Current Quest** | [VR Fire Safety Training System](https://github.com/queyyz/Virtual-Reality-Fire-Safety-Training-System) |
+| ⚔️ **Latest Clear** | [VR Fire Safety Training System](https://github.com/queyyz/VirtualRealityFireSafetyTrainingSystem) |
 | 🚩 **Next Checkpoint** | Internship · June 2027 – March 2028 |
 
 I'm a third-year Software Engineering student who loves turning ideas
@@ -59,37 +59,51 @@ so I can understand both how a system works and why people need it.
 
 ## 🗺️ Quest Log
 
-### ⚔️ Active Quest: VR Fire Safety Training System
+### ⚔️ Main Quest: VR Fire Safety Training System
 
-![Status](https://img.shields.io/badge/Status-In_Development-f2b705?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Completed-2e8b57?style=flat-square)
 ![Mode](https://img.shields.io/badge/Mode-Solo-c2477b?style=flat-square)
 ![Platform](https://img.shields.io/badge/Platform-Meta_Quest-0467DF?style=flat-square&logo=meta&logoColor=white)
 ![Course](https://img.shields.io/badge/Course-ENGSE211-555555?style=flat-square)
 
 Practise fighting fires and escaping buildings in VR, safely and
 as many times as you need, without real flames.
-A standalone training prototype for Meta Quest.
+A standalone training prototype built for Meta Quest 2.
 
 **Quest objectives**
 
-- [ ] Learn the 4 fire classes and the right extinguisher for each
-- [ ] Put out 4 kinds of fire while the system checks your extinguisher and steps
-- [ ] Escape from 3 places: a classroom, a dormitory, and an office building
-- [ ] Get a score and personal feedback the moment you finish
-- [ ] Stay comfortable with free locomotion, speed control, and vignette
+- [x] Learn the 4 fire classes and the right extinguisher for each
+- [x] Put out 4 kinds of fire while the system checks your extinguisher and steps
+- [x] Escape from 3 places: a classroom, a dormitory, and an office building
+- [x] Get a score and personal feedback the moment you finish
+- [x] Stay comfortable with free locomotion, speed control, and vignette
 
 **My role:** Everything, solo: requirements, system design, VR development,
 scene building, scoring system, testing, and documentation.
 
 **Built with:** Unity · C# · XR Interaction Toolkit · OpenXR · Meta Quest
 
-[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/queyyz/Virtual-Reality-Fire-Safety-Training-System)
-[![View Code](https://img.shields.io/badge/View_Code-c2477b?style=for-the-badge&logo=unity&logoColor=white)](https://github.com/queyyz/VRFireSafetyTraining)
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/queyyz/VirtualRealityFireSafetyTrainingSystem)
+[![View Code](https://img.shields.io/badge/View_Code-c2477b?style=for-the-badge&logo=unity&logoColor=white)](https://github.com/queyyz/VirtualRealityFireSafetyTrainingSystem/tree/main/unity)
 
-**In the code so far:** pick from 6 extinguishers, use one in the right order
-(pull, aim, squeeze, sweep), and get a score at the end. The training rules are
-plain C# with 23 test cases that run without Unity. The VR evacuation levels
-aren't built yet.
+**What's inside:** 1 lesson, 4 firefighting levels, 3 evacuation levels, and
+free practice in 4 places. You can also play it on a computer without a headset.
+The training rules are plain C#, so they can be tested without opening Unity.
+
+### 🔥 Side Quest: FlameMatch
+
+![Status](https://img.shields.io/badge/Status-Completed-2e8b57?style=flat-square)
+![Mode](https://img.shields.io/badge/Mode-Solo-c2477b?style=flat-square)
+![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?style=flat-square)
+
+A short practice game: see what is burning, pick the right fire extinguisher,
+then use it in the right order. It covers 4 fire classes and 6 extinguisher
+types, and explains what would have worked after each round.
+
+**Built with:** Unity · C# · Universal Render Pipeline · Input System
+
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/queyyz/FlameMatch)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-c2477b?style=for-the-badge)](https://github.com/queyyz/FlameMatch/releases/latest)
 
 ### 📱 Side Quest: FireSOSS
 
