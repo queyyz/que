@@ -9,6 +9,8 @@
 ![Internship](https://img.shields.io/badge/Open_to_internship-Jun_2027_–_Mar_2028-8a4f7d?style=flat-square)
 ![Visitors](https://komarev.com/ghpvc/?username=queyyz&style=flat-square&color=c2477b&label=Players+visited)
 
+[![Resume](https://img.shields.io/badge/Resume-queyyz.github.io%2Fresume-c2477b?style=for-the-badge)](https://queyyz.github.io/resume/)
+
 </div>
 
 ---
@@ -155,6 +157,7 @@ Looking for a **Player 2** for an internship or a project? Let's connect.
 
 ## 📫 ติดต่อ | Contact
 
+[![Resume](https://img.shields.io/badge/Resume-queyyz.github.io%2Fresume-c2477b?style=for-the-badge)](https://queyyz.github.io/resume/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Tanapol_Treerattananupap-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIgOGg0LjUwMHYxNEgyek00LjI1MCAxLjcwMGEyLjYwMCAyLjYwMCAwIDEgMSAwIDUuMjAwIDIuNjAwIDIuNjAwIDAgMCAxIDAtNS4yMDB6TTkuMzAwIDhoNC4zMDB2MS45NTBoLjA2Yy42LTEuMTMwIDIuMDYwLTIuMzAwIDQuMjQwLTIuMzAwIDQuNTQwIDAgNS4zODAgMi45ODAgNS4zODAgNi44NjBWMjJoLTQuNDkwdi02LjY0MGMwLTEuNTgwLS4wMy0zLjYyMC0yLjIwMC0zLjYyMC0yLjIxMCAwLTIuNTUwIDEuNzIwLTIuNTUwIDMuNTAwVjIySDkuMzAweiIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/tanapol-treerattananupap-5a3042455/)
 [![Email](https://img.shields.io/badge/Email-melovekamisatoayaka%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:melovekamisatoayaka@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-queyyz-181717?style=for-the-badge&logo=github)](https://github.com/queyyz)
