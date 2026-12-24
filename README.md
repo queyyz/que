@@ -69,7 +69,7 @@ so I can understand both how a system works and why people need it.
 
 ## <img src="./assets/h-quests.svg" width="100%" alt="Quest Log" />
 
-<img src="./assets/quest-map.svg" width="100%" alt="Quest map. Cleared: VR Fire Safety, FlameMatch. Also visited: FireSOSS, AI_YOLO, Agent Wallboard. The next quest is loading." />
+<img src="./assets/quest-map-2.svg" width="100%" alt="Quest map. Cleared: VR Fire Safety, FlameMatch. Also visited: FireSOSS, AI_YOLO, Agent Wallboard. The next quest is loading." />
 
 ### ⚔️ Main Quest: VR Fire Safety Training System
 
