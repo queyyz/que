@@ -43,7 +43,7 @@ so I can understand both how a system works and why people need it.
 
 ## <img src="./assets/h-gear.svg" width="100%" alt="Inventory" />
 
-<img src="./assets/inventory.svg" width="100%" alt="Inventory. Engines and Code: Unity, Godot, Unreal, C#. XR: XR Toolkit, OpenXR, Meta Quest. Art and Audio: Photoshop, Aseprite, Blender, Maya, Substance, GIMP, FMOD, Audacity. Story Game Kit: Learning Next: Ren'Py, Ink, Yarn Spinner, Live2D, Spine, Clip Studio. Workshop: Git, GitHub, Unity VCS, VS Code, Visual Studio, Figma. AI Companions: Claude, Codex." />
+<img src="./assets/inventory-2.svg" width="100%" alt="Inventory. Engines and Code: Unity, Godot, Unreal, C#. XR: XR Toolkit, OpenXR, Meta Quest. Art and Audio: Photoshop, Aseprite, Blender, Maya, Substance, GIMP, FMOD, Audacity. Story Game Kit, learning next: Ren'Py, Ink, Yarn Spinner, Live2D, Spine, Clip Studio. Workshop: Git, GitHub, Unity VCS, VS Code, Figma. AI Companions: Claude, Codex." />
 
 <sub>Dashed slots are tools I am learning next.</sub>
 
