@@ -177,10 +177,6 @@ fixes, error handling, dependency updates, and automated API tests.
 | 🏅 | **IC3 Digital Literacy Certification** | Global Standard 6 — Level 1 | Jan 23, 2026 |
 | 🛡️ | **Fortinet NSE 2** | Network Security Expert Level 2 | ✔️ |
 
-## <img src="./assets/h-contact.svg" width="100%" alt="Multiplayer Lobby" />
-
-Looking for a **Player 2** for an internship or a project? Let's connect.
-
 ## 📫 ติดต่อ | Contact
 
 [![Resume](https://img.shields.io/badge/Resume-queyyz.github.io%2Fresume-c2477b?style=for-the-badge)](https://queyyz.github.io/resume/)
