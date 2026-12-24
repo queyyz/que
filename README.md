@@ -26,14 +26,15 @@
 | 🛡️ **Class** | Game Developer · Software Engineering Student |
 | 🏰 **Guild** | Rajamangala University of Technology Lanna (RMUTL), Chiang Mai 🇹🇭 |
 | 📈 **Level** | Year 3 · Graduating in 2028 |
-| ⚔️ **Latest Clear** | [VR Fire Safety Training System](https://github.com/queyyz/VirtualRealityFireSafetyTrainingSystem) |
+| ⚔️ **Main Quest** | [VR Fire Safety Training System](https://github.com/queyyz/VirtualRealityFireSafetyTrainingSystem) |
 | 🚩 **Next Checkpoint** | Internship · June 2027 – March 2028 |
 
 </details>
 
 I'm a third-year Software Engineering student who loves turning ideas
-into interactive worlds. My main path is **game and XR development**,
-and I'm also building skills in **web development** and **business analysis**,
+into interactive worlds. My main path is **game development**, and I want to
+make games in many different genres. I'm also building skills in
+**web development** and **business analysis**,
 so I can understand both how a system works and why people need it.
 
 ## <img src="./assets/h-skills.svg" width="100%" alt="Skill Tree" />
