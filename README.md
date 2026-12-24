@@ -43,17 +43,29 @@ so I can understand both how a system works and why people need it.
 
 ## <img src="./assets/h-gear.svg" width="100%" alt="Inventory" />
 
+<img src="./assets/inventory.svg" width="100%" alt="Inventory. Engines and Code: Unity, Godot, Unreal, C#. XR: XR Toolkit, OpenXR, Meta Quest. Art and Audio: Photoshop, Aseprite, Blender, Maya, Substance, GIMP, FMOD, Audacity. Story Game Kit: Learning Next: Ren'Py, Ink, Yarn Spinner, Live2D, Spine, Clip Studio. Workshop: Git, GitHub, Unity VCS, VS Code, Visual Studio, Figma. AI Companions: Claude, Codex." />
+
+<sub>Dashed slots are tools I am learning next.</sub>
+
+<details>
+<summary>Open the full inventory</summary>
+
 | Slot | Gear |
 |---|---|
 | ⚔️ **Game & XR** | <img src="https://skillicons.dev/icons?i=unity,unreal,godot,cs" height="40" /><br>![XR Interaction Toolkit](https://img.shields.io/badge/XR_Interaction_Toolkit-222222?style=flat-square&logo=unity&logoColor=white) ![OpenXR](https://img.shields.io/badge/OpenXR-5C2D91?style=flat-square) ![Meta Quest](https://img.shields.io/badge/Meta_Quest-0467DF?style=flat-square&logo=meta&logoColor=white) |
 | 🎨 **Art & Audio** | <img src="https://skillicons.dev/icons?i=blender,ps" height="40" /><br>![Maya](https://img.shields.io/badge/Maya-37A5CC?style=flat-square&logo=autodeskmaya&logoColor=white) ![Substance Painter](https://img.shields.io/badge/Substance_Painter-1C1C1C?style=flat-square) ![GIMP](https://img.shields.io/badge/GIMP-5C5543?style=flat-square&logo=gimp&logoColor=white) ![Aseprite](https://img.shields.io/badge/Aseprite-7D929E?style=flat-square&logo=aseprite&logoColor=white) ![FMOD](https://img.shields.io/badge/FMOD-000000?style=flat-square&logo=fmod&logoColor=white) ![Audacity](https://img.shields.io/badge/Audacity-0000CC?style=flat-square&logo=audacity&logoColor=white) |
-| 🧪 **Languages** | <img src="https://skillicons.dev/icons?i=js,ts,py,c" height="40" /> |
+| 📖 **Story Games**<br><sub>Learning next</sub> | ![Ren'Py](https://img.shields.io/badge/Ren'Py-B5485A?style=flat-square&logo=renpy&logoColor=white) ![Ink](https://img.shields.io/badge/Ink-3A2A4A?style=flat-square) ![Yarn Spinner](https://img.shields.io/badge/Yarn_Spinner-2F7D57?style=flat-square) ![Live2D](https://img.shields.io/badge/Live2D-C4622D?style=flat-square) ![Spine](https://img.shields.io/badge/Spine-D63A0A?style=flat-square&logo=spine&logoColor=white) ![Clip Studio Paint](https://img.shields.io/badge/Clip_Studio_Paint-3B6FA8?style=flat-square) |
+| 🧪 **Languages** | <img src="https://skillicons.dev/icons?i=cs,js,ts,py,c,dart,kotlin,html,css" height="40" /> |
 | 🌐 **Web** | <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express" height="40" /> |
-| 📱 **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio" height="40" /><br>![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black) |
+| 📱 **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,androidstudio" height="40" /><br>![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black) |
 | 🗄️ **Database** | <img src="https://skillicons.dev/icons?i=postgres,firebase" height="40" /> |
-| 🛠️ **Tools** | <img src="https://skillicons.dev/icons?i=github,vscode,visualstudio,docker,postman,figma" height="40" /><br>![Unity Version Control](https://img.shields.io/badge/Unity_Version_Control-222222?style=flat-square&logo=unity&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat-square&logo=trello&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) |
+| 👁️ **AI & Vision** | ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=ultralytics&logoColor=white) ![Label Studio](https://img.shields.io/badge/Label_Studio-C4532F?style=flat-square) |
+| 🛠️ **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,docker,postman,figma" height="40" /><br>![Unity Version Control](https://img.shields.io/badge/Unity_Version_Control-222222?style=flat-square&logo=unity&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat-square&logo=trello&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) |
+| 🤖 **AI Companions** | ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square) |
 
 <sub>Gear collected through coursework and hands-on projects.</sub>
+
+</details>
 
 ## <img src="./assets/h-quests.svg" width="100%" alt="Quest Log" />
 
