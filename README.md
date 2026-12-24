@@ -71,7 +71,11 @@ so I can understand both how a system works and why people need it.
 
 <img src="./assets/quest-map-3.svg" width="100%" alt="A nine-tailed fox guarding six quest flames. Cleared: VR Fire Safety, FlameMatch. Also visited: FireSOSS (prototype), AI_YOLO (object detection), Agent Wallboard (co-op). The next quest is loading." />
 
-### ⚔️ Main Quest: VR Fire Safety Training System
+<sub>Select a quest to open its details.</sub>
+
+<details>
+<summary><b>⚔️ Main Quest: VR Fire Safety Training System</b> · Completed · Solo · Meta Quest</summary>
+<br>
 
 ![Status](https://img.shields.io/badge/Status-Completed-2e8b57?style=flat-square)
 ![Mode](https://img.shields.io/badge/Mode-Solo-c2477b?style=flat-square)
@@ -92,7 +96,11 @@ scene building, scoring system, testing, and documentation.
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/queyyz/VirtualRealityFireSafetyTrainingSystem)
 [![View Code](https://img.shields.io/badge/View_Code-c2477b?style=for-the-badge&logo=unity&logoColor=white)](https://github.com/queyyz/VirtualRealityFireSafetyTrainingSystem/tree/main/unity)
 
-### 🔥 Side Quest: FlameMatch
+</details>
+
+<details>
+<summary><b>🔥 Side Quest: FlameMatch</b> · Completed · Solo · Windows</summary>
+<br>
 
 ![Status](https://img.shields.io/badge/Status-Completed-2e8b57?style=flat-square)
 ![Mode](https://img.shields.io/badge/Mode-Solo-c2477b?style=flat-square)
@@ -107,7 +115,11 @@ types, and explains what would have worked after each round.
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/queyyz/FlameMatch)
 [![Download for Windows](https://img.shields.io/badge/Download_for_Windows-c2477b?style=for-the-badge)](https://github.com/queyyz/FlameMatch/releases/latest)
 
-### 📱 Side Quest: FireSOSS
+</details>
+
+<details>
+<summary><b>📱 Side Quest: FireSOSS</b> · Android prototype</summary>
+<br>
 
 ![Type](https://img.shields.io/badge/Type-Android_Prototype-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
@@ -120,7 +132,11 @@ stations. You send the message yourself; the app doesn't alert emergency service
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/queyyz/FireSOSS)
 
-### 👁️ Side Quest: AI_YOLO
+</details>
+
+<details>
+<summary><b>👁️ Side Quest: AI_YOLO</b> · Object detection</summary>
+<br>
 
 ![Type](https://img.shields.io/badge/Type-Object_Detection-c2477b?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -133,7 +149,11 @@ annotations to training, then testing on images, video, and a live camera.
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/queyyz/AI_YOLO)
 
-### 🤝 Co-op Quest: Agent Wallboard
+</details>
+
+<details>
+<summary><b>🤝 Co-op Quest: Agent Wallboard</b> · Team project</summary>
+<br>
 
 ![Mode](https://img.shields.io/badge/Mode-Team-8a4f7d?style=flat-square)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
@@ -146,9 +166,9 @@ fixes, error handling, dependency updates, and automated API tests.
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/queyyz/Agent_Wallboard_Team)
 
-### 🔒 Next Quest
+</details>
 
-*Loading...* New projects are on the way.
+**🔒 Next Quest:** *Loading...* New projects are on the way.
 
 ## <img src="./assets/h-garden.svg" width="100%" alt="Contribution Garden" />
 
