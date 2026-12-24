@@ -2,7 +2,7 @@
 
 <a href="https://queyyz.github.io/resume/"><img src="./assets/shrine-banner.svg" width="100%" alt="Yo, I'm Tanapol" /></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=24&duration=2500&pause=1000&color=E8739F&center=true&vCenter=true&multiline=true&repeat=false&width=520&height=80&lines=Respawn.+Debug.+Level+up.;Building+worlds+you+can+step+into." alt="Respawn. Debug. Level up." />
+<img src="./assets/motto.svg" width="80%" alt="「世界がないなら、創ればいい。」 If the world doesn't exist, I'll just create it." />
 
 ![Level](https://img.shields.io/badge/Level-Year_3-c2477b?style=flat-square)
 ![Guild](https://img.shields.io/badge/Guild-RMUTL_Chiang_Mai-c2477b?style=flat-square)
