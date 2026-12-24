@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/sakura-banner.svg" width="100%" alt="Yo, I'm Tanapol" />
+<a href="https://queyyz.github.io/resume/"><img src="./assets/sakura-banner.svg" width="100%" alt="Yo, I'm Tanapol" /></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=24&duration=2500&pause=1000&color=E8739F&center=true&vCenter=true&multiline=true&repeat=false&width=520&height=80&lines=Respawn.+Debug.+Level+up.;Building+worlds+you+can+step+into." alt="Respawn. Debug. Level up." />
 
@@ -13,9 +13,12 @@
 
 </div>
 
----
+## <img src="./assets/h-player.svg" width="100%" alt="Player Card" />
 
-## 🎮 Player Card
+<img src="./assets/status.svg" width="100%" alt="Player card. Tanapol Treerattananupap, Game Developer and Software Engineering student at RMUTL Chiang Mai. Year 3 of 4, graduating in 2028. Next: internship, June 2027 to March 2028. 5 featured projects, 7 VR levels, 64 automated checks, 2 certificates." />
+
+<details>
+<summary>Player details as text</summary>
 
 | | |
 |---|---|
@@ -26,14 +29,19 @@
 | ⚔️ **Latest Clear** | [VR Fire Safety Training System](https://github.com/queyyz/VirtualRealityFireSafetyTrainingSystem) |
 | 🚩 **Next Checkpoint** | Internship · June 2027 – March 2028 |
 
+</details>
+
 I'm a third-year Software Engineering student who loves turning ideas
 into interactive worlds. My main path is **game and XR development**,
 and I'm also building skills in **web development** and **business analysis**,
 so I can understand both how a system works and why people need it.
 
----
+## <img src="./assets/h-skills.svg" width="100%" alt="Skill Tree" />
 
-## 🌳 Skill Tree
+<img src="./assets/skill-tree.svg" width="100%" alt="Skill tree. Main path: Game Development, XR and Virtual Reality. Side paths: Web Development, Mobile Apps, UI/UX Design. Support skills: Business Analysis, Software Engineering, Software Testing, Cybersecurity." />
+
+<details>
+<summary>Skills as text</summary>
 
 | Path | Skills |
 |---|---|
@@ -41,9 +49,9 @@ so I can understand both how a system works and why people need it.
 | 🌐 **Side Paths** | Web Development · Mobile Application Development · UI/UX Design |
 | 📊 **Support Skills** | Business Analysis · Software Engineering · Software Testing · Cybersecurity |
 
----
+</details>
 
-## 🎒 Inventory
+## <img src="./assets/h-gear.svg" width="100%" alt="Inventory" />
 
 | Slot | Gear |
 |---|---|
@@ -57,9 +65,9 @@ so I can understand both how a system works and why people need it.
 
 <sub>Gear collected through coursework and hands-on projects.</sub>
 
----
+## <img src="./assets/h-quests.svg" width="100%" alt="Quest Log" />
 
-## 🗺️ Quest Log
+<img src="./assets/quest-map.svg" width="100%" alt="Quest map. Cleared: VR Fire Safety, FlameMatch. Also visited: FireSOSS, AI_YOLO, Agent Wallboard. The next quest is loading." />
 
 ### ⚔️ Main Quest: VR Fire Safety Training System
 
@@ -140,18 +148,20 @@ fixes, error handling, dependency updates, and automated API tests.
 
 *Loading...* New projects are on the way.
 
----
+## <img src="./assets/h-garden.svg" width="100%" alt="Contribution Garden" />
 
-## 🏆 Achievements Unlocked
+<img src="https://raw.githubusercontent.com/queyyz/queyyz/output/garden.svg" width="100%" alt="My GitHub contributions over the last year, drawn as cherry blossoms" />
+
+<sub>One blossom for each day with a contribution.</sub>
+
+## <img src="./assets/h-medals.svg" width="100%" alt="Achievements Unlocked" />
 
 | | Achievement | Details | Unlocked |
 |---|---|---|---|
 | 🏅 | **IC3 Digital Literacy Certification** | Global Standard 6 — Level 1 | Jan 23, 2026 |
 | 🛡️ | **Fortinet NSE 2** | Network Security Expert Level 2 | ✔️ |
 
----
-
-## 🕹️ Multiplayer Lobby
+## <img src="./assets/h-contact.svg" width="100%" alt="Multiplayer Lobby" />
 
 Looking for a **Player 2** for an internship or a project? Let's connect.
 
@@ -166,8 +176,6 @@ Looking for a **Player 2** for an internship or a project? Let's connect.
 
 <div align="center">
 
-*Still leveling up, one commit at a time.* 🎮
-
-<img src="./assets/sakura-footer.svg" width="100%" alt="" />
+<img src="./assets/sakura-footer.svg" width="100%" alt="Still leveling up, one commit at a time." />
 
 </div>
