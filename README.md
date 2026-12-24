@@ -33,24 +33,13 @@
 
 I'm a third-year Software Engineering student who loves turning ideas
 into interactive worlds. My main path is **game development**, and I want to
-make games in many different genres. I'm also building skills in
+make games in many different genres, especially **story-driven games**. I'm also building skills in
 **web development** and **business analysis**,
 so I can understand both how a system works and why people need it.
 
 ## <img src="./assets/h-skills.svg" width="100%" alt="Skill Tree" />
 
-<img src="./assets/skill-tree.svg" width="100%" alt="Skill tree. Main path: Game Development, XR and Virtual Reality. Side paths: Web Development, Mobile Apps, UI/UX Design. Support skills: Business Analysis, Software Engineering, Software Testing, Cybersecurity." />
-
-<details>
-<summary>Skills as text</summary>
-
-| Path | Skills |
-|---|---|
-| 🎮 **Main Path** | Game Development · XR / Virtual Reality |
-| 🌐 **Side Paths** | Web Development · Mobile Application Development · UI/UX Design |
-| 📊 **Support Skills** | Business Analysis · Software Engineering · Software Testing · Cybersecurity |
-
-</details>
+<img src="./assets/skill-tree-3.svg" width="100%" alt="Skill tree. Main path: Game Development, Story-Driven Games, XR and Virtual Reality, Gameplay Programming, Level Design. Side paths: Web Development, Mobile Apps, UI/UX Design. Support skills: Business Analysis, Software Testing, Cybersecurity." />
 
 ## <img src="./assets/h-gear.svg" width="100%" alt="Inventory" />
 
