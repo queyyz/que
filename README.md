@@ -188,6 +188,6 @@ fixes, error handling, dependency updates, and automated API tests.
 
 <div align="center">
 
-<img src="./assets/shrine-footer.svg" width="100%" alt="Still leveling up, one commit at a time." />
+<img src="./assets/shrine-footer-2.svg" width="100%" alt="「次に創る世界で、また会おう。」 See you in the next world I create." />
 
 </div>
