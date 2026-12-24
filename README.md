@@ -15,7 +15,7 @@
 
 ## <img src="./assets/h-player.svg" width="100%" alt="Player Card" />
 
-<img src="./assets/status.svg" width="100%" alt="Player card. Tanapol Treerattananupap, Game Developer and Software Engineering student at RMUTL Chiang Mai. Year 3 of 4, graduating in 2028. Next: internship, June 2027 to March 2028. 5 featured projects, 7 VR levels, 64 automated checks, 2 certificates." />
+<img src="./assets/player-card.svg" width="100%" alt="Player card. Tanapol Treerattananupap, Game Developer and Software Engineering student at RMUTL Chiang Mai. Year 3 of 4, graduating in 2028. Next: internship, June 2027 to March 2028." />
 
 <details>
 <summary>Player details as text</summary>
