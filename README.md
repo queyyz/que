@@ -170,12 +170,6 @@ fixes, error handling, dependency updates, and automated API tests.
 
 **🔒 Next Quest:** *Loading...* New projects are on the way.
 
-## <img src="./assets/h-garden.svg" width="100%" alt="Contribution Garden" />
-
-<img src="https://raw.githubusercontent.com/queyyz/queyyz/output/garden.svg" width="100%" alt="My GitHub contributions over the last year, drawn as cherry blossoms" />
-
-<sub>One blossom for each day with a contribution.</sub>
-
 ## <img src="./assets/h-medals.svg" width="100%" alt="Achievements Unlocked" />
 
 | | Achievement | Details | Unlocked |
