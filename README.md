@@ -174,8 +174,20 @@ fixes, error handling, dependency updates, and automated API tests.
 
 | | Achievement | Details | Unlocked |
 |---|---|---|---|
+| 🎮 | **[Released FlameMatch](https://github.com/queyyz/FlameMatch/releases/latest)** | Solo Unity game, free to download for Windows | Dec 23, 2026 |
+| 🥽 | **[Completed a Solo VR Project](https://github.com/queyyz/VirtualRealityFireSafetyTrainingSystem)** | Fire safety training for Meta Quest 2 | Dec 2026 |
+| 👁️ | **[Trained an Object Detector](https://github.com/queyyz/AI_YOLO)** | YOLO model that recognises 3 drinks | 2026 |
 | 🏅 | **IC3 Digital Literacy Certification** | Global Standard 6 — Level 1 | Jan 23, 2026 |
 | 🛡️ | **Fortinet NSE 2** | Network Security Expert Level 2 | ✔️ |
+| 🔒 | **Release My First Story Adventure Game** | A short game with choices and more than one ending | Up next |
+| 🔒 | [Global Game Jam 2027](https://globalgamejam.org/) | Make a new game from scratch at a game jam | Jan 25–31, 2027 |
+| 🔒 | [Your First Yarn Spinner Game](https://docs.yarnspinner.dev/yarn-spinner-for-unity/example-project-1) | Yarn Spinner tutorial for Unity | Up next |
+| 🔒 | [2D Adventure Game](https://learn.unity.com/course/2d-beginner-adventure-game) | Unity Learn course | Planned |
+| 🔒 | [Learning Ink + Unity](https://videlais.github.io/learning-ink-unity/) | Free online book on interactive stories | Planned |
+| 🔒 | [Unity Essentials](https://learn.unity.com/pathway/unity-essentials) | Unity Learn pathway | Up next |
+| 🔒 | [Foundational C# with Microsoft](https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft/) | freeCodeCamp certification | Up next |
+| 🔒 | [VR Development](https://learn.unity.com/pathway/vr-development) | Unity Learn pathway | Planned |
+| 🔒 | [Junior Programmer](https://learn.unity.com/pathway/junior-programmer) | Unity Learn pathway | Planned |
 
 ## <img src="./assets/h-contact-2.svg" width="100%" alt="Contact" />
 
