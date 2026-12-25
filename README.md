@@ -22,12 +22,12 @@
 
 | | |
 |---|---|
-| 🧑 **Player** | Tanapol Treerattananupap |
-| 🛡️ **Class** | Game Developer · Software Engineering Student |
-| 🏰 **Guild** | Rajamangala University of Technology Lanna (RMUTL), Chiang Mai 🇹🇭 |
-| 📈 **Level** | Year 3 · Graduating in 2028 |
-| ⚔️ **Main Quest** | [VR Fire Safety Training System](https://github.com/queyyz/VirtualRealityFireSafetyTrainingSystem) |
-| 🚩 **Next Checkpoint** | Internship · June 2027 – March 2028 |
+| <picture><img align="absmiddle" src="./assets/icon-kitsune.svg" width="24" alt="" /></picture>&nbsp;**Player** | Tanapol Treerattananupap |
+| <picture><img align="absmiddle" src="./assets/icon-kabuto.svg" width="24" alt="" /></picture>&nbsp;**Class** | Game Developer · Software Engineering Student |
+| <picture><img align="absmiddle" src="./assets/icon-pagoda.svg" width="24" alt="" /></picture>&nbsp;**Guild** | Rajamangala University of Technology Lanna (RMUTL), Chiang Mai 🇹🇭 |
+| <picture><img align="absmiddle" src="./assets/icon-fuji.svg" width="24" alt="" /></picture>&nbsp;**Level** | Year 3 · Graduating in 2028 |
+| <picture><img align="absmiddle" src="./assets/icon-katana.svg" width="24" alt="" /></picture>&nbsp;**Main Quest** | [VR Fire Safety Training System](https://github.com/queyyz/VirtualRealityFireSafetyTrainingSystem) |
+| <picture><img align="absmiddle" src="./assets/icon-torii.svg" width="24" alt="" /></picture>&nbsp;**Next Checkpoint** | Internship · June 2027 – March 2028 |
 
 </details>
 
@@ -52,16 +52,16 @@ so I can understand both how a system works and why people need it.
 
 | Slot | Gear |
 |---|---|
-| ⚔️ **Game & XR** | <img src="https://skillicons.dev/icons?i=unity,unreal,godot,cs" height="40" /><br>![XR Interaction Toolkit](https://img.shields.io/badge/XR_Interaction_Toolkit-222222?style=flat-square&logo=unity&logoColor=white) ![OpenXR](https://img.shields.io/badge/OpenXR-5C2D91?style=flat-square) ![Meta Quest](https://img.shields.io/badge/Meta_Quest-0467DF?style=flat-square&logo=meta&logoColor=white) |
-| 🎨 **Art & Audio** | <img src="https://skillicons.dev/icons?i=blender,ps" height="40" /><br>![Maya](https://img.shields.io/badge/Maya-37A5CC?style=flat-square&logo=autodeskmaya&logoColor=white) ![Substance Painter](https://img.shields.io/badge/Substance_Painter-1C1C1C?style=flat-square) ![GIMP](https://img.shields.io/badge/GIMP-5C5543?style=flat-square&logo=gimp&logoColor=white) ![Aseprite](https://img.shields.io/badge/Aseprite-7D929E?style=flat-square&logo=aseprite&logoColor=white) ![FMOD](https://img.shields.io/badge/FMOD-000000?style=flat-square&logo=fmod&logoColor=white) ![Audacity](https://img.shields.io/badge/Audacity-0000CC?style=flat-square&logo=audacity&logoColor=white) |
-| 📖 **Story Games**<br><sub>Learning next</sub> | ![Ren'Py](https://img.shields.io/badge/Ren'Py-B5485A?style=flat-square&logo=renpy&logoColor=white) ![Ink](https://img.shields.io/badge/Ink-3A2A4A?style=flat-square) ![Yarn Spinner](https://img.shields.io/badge/Yarn_Spinner-2F7D57?style=flat-square) ![Live2D](https://img.shields.io/badge/Live2D-C4622D?style=flat-square) ![Spine](https://img.shields.io/badge/Spine-D63A0A?style=flat-square&logo=spine&logoColor=white) ![Clip Studio Paint](https://img.shields.io/badge/Clip_Studio_Paint-3B6FA8?style=flat-square) |
-| 🧪 **Languages** | <img src="https://skillicons.dev/icons?i=cs,js,ts,py,c,dart,kotlin,html,css" height="40" /> |
-| 🌐 **Web** | <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express" height="40" /> |
-| 📱 **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,androidstudio" height="40" /><br>![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black) |
-| 🗄️ **Database** | <img src="https://skillicons.dev/icons?i=postgres,firebase" height="40" /> |
-| 👁️ **AI & Vision** | ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=ultralytics&logoColor=white) ![Label Studio](https://img.shields.io/badge/Label_Studio-C4532F?style=flat-square) |
-| 🛠️ **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,docker,postman,figma" height="40" /><br>![Unity Version Control](https://img.shields.io/badge/Unity_Version_Control-222222?style=flat-square&logo=unity&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat-square&logo=trello&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) |
-| 🤖 **AI Companions** | ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square) |
+| <picture><img align="absmiddle" src="./assets/icon-katana.svg" width="24" alt="" /></picture>&nbsp;**Game & XR** | <img src="https://skillicons.dev/icons?i=unity,unreal,godot,cs" height="40" /><br>![XR Interaction Toolkit](https://img.shields.io/badge/XR_Interaction_Toolkit-222222?style=flat-square&logo=unity&logoColor=white) ![OpenXR](https://img.shields.io/badge/OpenXR-5C2D91?style=flat-square) ![Meta Quest](https://img.shields.io/badge/Meta_Quest-0467DF?style=flat-square&logo=meta&logoColor=white) |
+| <picture><img align="absmiddle" src="./assets/icon-fan.svg" width="24" alt="" /></picture>&nbsp;**Art & Audio** | <img src="https://skillicons.dev/icons?i=blender,ps" height="40" /><br>![Maya](https://img.shields.io/badge/Maya-37A5CC?style=flat-square&logo=autodeskmaya&logoColor=white) ![Substance Painter](https://img.shields.io/badge/Substance_Painter-1C1C1C?style=flat-square) ![GIMP](https://img.shields.io/badge/GIMP-5C5543?style=flat-square&logo=gimp&logoColor=white) ![Aseprite](https://img.shields.io/badge/Aseprite-7D929E?style=flat-square&logo=aseprite&logoColor=white) ![FMOD](https://img.shields.io/badge/FMOD-000000?style=flat-square&logo=fmod&logoColor=white) ![Audacity](https://img.shields.io/badge/Audacity-0000CC?style=flat-square&logo=audacity&logoColor=white) |
+| <picture><img align="absmiddle" src="./assets/icon-scroll.svg" width="24" alt="" /></picture>&nbsp;**Story Games**<br><sub>Learning next</sub> | ![Ren'Py](https://img.shields.io/badge/Ren'Py-B5485A?style=flat-square&logo=renpy&logoColor=white) ![Ink](https://img.shields.io/badge/Ink-3A2A4A?style=flat-square) ![Yarn Spinner](https://img.shields.io/badge/Yarn_Spinner-2F7D57?style=flat-square) ![Live2D](https://img.shields.io/badge/Live2D-C4622D?style=flat-square) ![Spine](https://img.shields.io/badge/Spine-D63A0A?style=flat-square&logo=spine&logoColor=white) ![Clip Studio Paint](https://img.shields.io/badge/Clip_Studio_Paint-3B6FA8?style=flat-square) |
+| <picture><img align="absmiddle" src="./assets/icon-gourd.svg" width="24" alt="" /></picture>&nbsp;**Languages** | <img src="https://skillicons.dev/icons?i=cs,js,ts,py,c,dart,kotlin,html,css" height="40" /> |
+| <picture><img align="absmiddle" src="./assets/icon-temari.svg" width="24" alt="" /></picture>&nbsp;**Web** | <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express" height="40" /> |
+| <picture><img align="absmiddle" src="./assets/icon-lantern.svg" width="24" alt="" /></picture>&nbsp;**Mobile** | <img src="https://skillicons.dev/icons?i=flutter,androidstudio" height="40" /><br>![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black) |
+| <picture><img align="absmiddle" src="./assets/icon-tansu.svg" width="24" alt="" /></picture>&nbsp;**Database** | <img src="https://skillicons.dev/icons?i=postgres,firebase" height="40" /> |
+| <picture><img align="absmiddle" src="./assets/icon-mirror.svg" width="24" alt="" /></picture>&nbsp;**AI & Vision** | ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=ultralytics&logoColor=white) ![Label Studio](https://img.shields.io/badge/Label_Studio-C4532F?style=flat-square) |
+| <picture><img align="absmiddle" src="./assets/icon-mallet.svg" width="24" alt="" /></picture>&nbsp;**Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,docker,postman,figma" height="40" /><br>![Unity Version Control](https://img.shields.io/badge/Unity_Version_Control-222222?style=flat-square&logo=unity&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat-square&logo=trello&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) |
+| <picture><img align="absmiddle" src="./assets/icon-shikigami.svg" width="24" alt="" /></picture>&nbsp;**AI Companions** | ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square) |
 
 <sub>Gear collected through coursework and hands-on projects.</sub>
 
@@ -78,7 +78,7 @@ so I can understand both how a system works and why people need it.
 <sub>Click a blue flame to open that project, or read the details below.</sub>
 
 <details>
-<summary><b>⚔️ Main Quest: VR Fire Safety Training System</b> · Completed · Solo · Meta Quest</summary>
+<summary><picture><img align="absmiddle" src="./assets/icon-katana.svg" width="24" alt="" /></picture>&nbsp;<b>Main Quest: VR Fire Safety Training System</b> · Completed · Solo · Meta Quest</summary>
 <br>
 
 ![Status](https://img.shields.io/badge/Status-Completed-2e8b57?style=flat-square)
@@ -103,7 +103,7 @@ scene building, scoring system, testing, and documentation.
 </details>
 
 <details>
-<summary><b>🔥 Side Quest: FlameMatch</b> · Completed · Solo · Windows</summary>
+<summary><picture><img align="absmiddle" src="./assets/icon-foxfire.svg" width="24" alt="" /></picture>&nbsp;<b>Side Quest: FlameMatch</b> · Completed · Solo · Windows</summary>
 <br>
 
 ![Status](https://img.shields.io/badge/Status-Completed-2e8b57?style=flat-square)
@@ -122,7 +122,7 @@ types, and explains what would have worked after each round.
 </details>
 
 <details>
-<summary><b>📱 Side Quest: FireSOSS</b> · Android prototype</summary>
+<summary><picture><img align="absmiddle" src="./assets/icon-lantern.svg" width="24" alt="" /></picture>&nbsp;<b>Side Quest: FireSOSS</b> · Android prototype</summary>
 <br>
 
 ![Type](https://img.shields.io/badge/Type-Android_Prototype-3DDC84?style=flat-square&logo=android&logoColor=white)
@@ -139,7 +139,7 @@ stations. You send the message yourself; the app doesn't alert emergency service
 </details>
 
 <details>
-<summary><b>👁️ Side Quest: AI_YOLO</b> · Object detection</summary>
+<summary><picture><img align="absmiddle" src="./assets/icon-mirror.svg" width="24" alt="" /></picture>&nbsp;<b>Side Quest: AI_YOLO</b> · Object detection</summary>
 <br>
 
 ![Type](https://img.shields.io/badge/Type-Object_Detection-c2477b?style=flat-square)
@@ -156,7 +156,7 @@ annotations to training, then testing on images, video, and a live camera.
 </details>
 
 <details>
-<summary><b>🤝 Co-op Quest: Agent Wallboard</b> · Team project</summary>
+<summary><picture><img align="absmiddle" src="./assets/icon-tomoe.svg" width="24" alt="" /></picture>&nbsp;<b>Co-op Quest: Agent Wallboard</b> · Team project</summary>
 <br>
 
 ![Mode](https://img.shields.io/badge/Mode-Team-8a4f7d?style=flat-square)
@@ -172,26 +172,26 @@ fixes, error handling, dependency updates, and automated API tests.
 
 </details>
 
-**🔒 Next Quest:** *Loading...* New projects are on the way.
+<picture><img align="absmiddle" src="./assets/icon-seal.svg" width="24" alt="" /></picture>&nbsp;**Next Quest:** *Loading...* New projects are on the way.
 
 ## <img src="./assets/h-medals.svg" width="100%" alt="Achievements Unlocked" />
 
-| | Achievement | Details | Unlocked |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Achievement | Details | Unlocked |
 |---|---|---|---|
-| 🎮 | **[Released FlameMatch](https://github.com/queyyz/FlameMatch/releases/latest)** | Solo Unity game, free to download for Windows | Dec 23, 2026 |
-| 🥽 | **[Completed a Solo VR Project](https://github.com/queyyz/VirtualRealityFireSafetyTrainingSystem)** | Fire safety training for Meta Quest 2 | Dec 2026 |
-| 👁️ | **[Trained an Object Detector](https://github.com/queyyz/AI_YOLO)** | YOLO model that recognises 3 drinks | 2026 |
-| 🏅 | **IC3 Digital Literacy Certification** | Global Standard 6 — Level 1 | Jan 23, 2026 |
-| 🛡️ | **Fortinet NSE 2** | Network Security Expert Level 2 | Aug 14, 2026 |
-| 🔒 | **Release My First Story Adventure Game** | A short game with choices and more than one ending | Up next |
-| 🔒 | [Global Game Jam 2027](https://globalgamejam.org/) | Make a new game from scratch at a game jam | Jan 25–31, 2027 |
-| 🔒 | [Your First Yarn Spinner Game](https://docs.yarnspinner.dev/yarn-spinner-for-unity/example-project-1) | Yarn Spinner tutorial for Unity | Up next |
-| 🔒 | [2D Adventure Game](https://learn.unity.com/course/2d-beginner-adventure-game) | Unity Learn course | Planned |
-| 🔒 | [Learning Ink + Unity](https://videlais.github.io/learning-ink-unity/) | Free online book on interactive stories | Planned |
-| 🔒 | [Unity Essentials](https://learn.unity.com/pathway/unity-essentials) | Unity Learn pathway | Up next |
-| 🔒 | [Foundational C# with Microsoft](https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft/) | freeCodeCamp certification | Up next |
-| 🔒 | [VR Development](https://learn.unity.com/pathway/vr-development) | Unity Learn pathway | Planned |
-| 🔒 | [Junior Programmer](https://learn.unity.com/pathway/junior-programmer) | Unity Learn pathway | Planned |
+| <picture><img align="absmiddle" src="./assets/icon-daruma.svg" width="24" alt="Unlocked" /></picture> | **[Released FlameMatch](https://github.com/queyyz/FlameMatch/releases/latest)** | Solo Unity game, free to download for Windows | Dec 23, 2026 |
+| <picture><img align="absmiddle" src="./assets/icon-oni.svg" width="24" alt="Unlocked" /></picture> | **[Completed a Solo VR Project](https://github.com/queyyz/VirtualRealityFireSafetyTrainingSystem)** | Fire safety training for Meta Quest 2 | Dec 2026 |
+| <picture><img align="absmiddle" src="./assets/icon-mirror.svg" width="24" alt="Unlocked" /></picture> | **[Trained an Object Detector](https://github.com/queyyz/AI_YOLO)** | YOLO model that recognises 3 drinks | 2026 |
+| <picture><img align="absmiddle" src="./assets/icon-medal.svg" width="24" alt="Unlocked" /></picture> | **IC3 Digital Literacy Certification** | Global Standard 6 — Level 1 | Jan 23, 2026 |
+| <picture><img align="absmiddle" src="./assets/icon-omamori.svg" width="24" alt="Unlocked" /></picture> | **Fortinet NSE 2** | Network Security Expert Level 2 | Aug 14, 2026 |
+| <picture><img align="absmiddle" src="./assets/icon-seal.svg" width="24" alt="Locked" /></picture> | **Release My First Story Adventure Game** | A short game with choices and more than one ending | Up next |
+| <picture><img align="absmiddle" src="./assets/icon-seal.svg" width="24" alt="Locked" /></picture> | [Global Game Jam 2027](https://globalgamejam.org/) | Make a new game from scratch at a game jam | Jan 25–31, 2027 |
+| <picture><img align="absmiddle" src="./assets/icon-seal.svg" width="24" alt="Locked" /></picture> | [Your First Yarn Spinner Game](https://docs.yarnspinner.dev/yarn-spinner-for-unity/example-project-1) | Yarn Spinner tutorial for Unity | Up next |
+| <picture><img align="absmiddle" src="./assets/icon-seal.svg" width="24" alt="Locked" /></picture> | [2D Adventure Game](https://learn.unity.com/course/2d-beginner-adventure-game) | Unity Learn course | Planned |
+| <picture><img align="absmiddle" src="./assets/icon-seal.svg" width="24" alt="Locked" /></picture> | [Learning Ink + Unity](https://videlais.github.io/learning-ink-unity/) | Free online book on interactive stories | Planned |
+| <picture><img align="absmiddle" src="./assets/icon-seal.svg" width="24" alt="Locked" /></picture> | [Unity Essentials](https://learn.unity.com/pathway/unity-essentials) | Unity Learn pathway | Up next |
+| <picture><img align="absmiddle" src="./assets/icon-seal.svg" width="24" alt="Locked" /></picture> | [Foundational C# with Microsoft](https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft/) | freeCodeCamp certification | Up next |
+| <picture><img align="absmiddle" src="./assets/icon-seal.svg" width="24" alt="Locked" /></picture> | [VR Development](https://learn.unity.com/pathway/vr-development) | Unity Learn pathway | Planned |
+| <picture><img align="absmiddle" src="./assets/icon-seal.svg" width="24" alt="Locked" /></picture> | [Junior Programmer](https://learn.unity.com/pathway/junior-programmer) | Unity Learn pathway | Planned |
 
 ## <img src="./assets/h-contact-2.svg" width="100%" alt="Contact" />
 
