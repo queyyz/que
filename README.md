@@ -69,9 +69,13 @@ so I can understand both how a system works and why people need it.
 
 ## <img src="./assets/h-quests.svg" width="100%" alt="Quest Log" />
 
-<img src="./assets/quest-map-3.svg" width="100%" alt="A nine-tailed fox guarding six quest flames. Cleared: VR Fire Safety, FlameMatch. Also visited: FireSOSS (prototype), AI_YOLO (object detection), Agent Wallboard (co-op). The next quest is loading." />
+<p align="center">
+<a href="https://github.com/queyyz/VirtualRealityFireSafetyTrainingSystem"><img align="top" src="./assets/quest-vr-fire-safety.svg" width="50%" alt="VR Fire Safety: open the project" /></a><a href="https://github.com/queyyz/FlameMatch"><img align="top" src="./assets/quest-flamematch.svg" width="50%" alt="FlameMatch: open the project" /></a><br />
+<a href="https://github.com/queyyz/FireSOSS"><img align="top" src="./assets/quest-firesoss.svg" width="18%" alt="FireSOSS: open the project" /></a><a href="https://queyyz.github.io/resume/"><img align="top" src="./assets/quest-fox.svg" width="64%" alt="A white nine-tailed fox with gold markings under a blood moon" /></a><a href="https://github.com/queyyz/AI_YOLO"><img align="top" src="./assets/quest-ai-yolo.svg" width="18%" alt="AI_YOLO: open the project" /></a><br />
+<a href="https://github.com/queyyz/Agent_Wallboard_Team"><img align="top" src="./assets/quest-agent-wallboard.svg" width="50%" alt="Agent Wallboard: open the project" /></a><a href="https://github.com/queyyz?tab=repositories"><img align="top" src="./assets/quest-next.svg" width="50%" alt="Next Quest: see all repositories" /></a>
+</p>
 
-<sub>Select a quest to open its details.</sub>
+<sub>Click a blue flame to open that project, or read the details below.</sub>
 
 <details>
 <summary><b>⚔️ Main Quest: VR Fire Safety Training System</b> · Completed · Solo · Meta Quest</summary>
